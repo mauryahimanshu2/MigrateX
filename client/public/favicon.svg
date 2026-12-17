@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="migratex-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea580c" />
+      <stop offset="50%" stop-color="#f27405" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#migratex-grad)" />
+  <path
+    d="M46.5 23.5L38 15a2 2 0 0 0-3.4 1.4V21H17a2.5 2.5 0 0 0 0 5h17.6v4.6A2 2 0 0 0 38 32l8.5-8.5zM17.5 40.5L26 49a2 2 0 0 0 3.4-1.4V43H47a2.5 2.5 0 0 0 0-5H29.4v-4.6A2 2 0 0 0 26 32l-8.5 8.5z"
+    fill="#ffffff"
+  />
+</svg>
